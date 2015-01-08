@@ -1,4 +1,4 @@
-Main PAge
-Downloads
-Help 
-Contact
+* Main Page
+* Downloads
+* Help 
+* Contact
